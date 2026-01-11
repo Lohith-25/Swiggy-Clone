@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Noodles Collection</title>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: "Poppins", system-ui;
+      background: #f7f7f8;
+      color: #141414;
+    }
+
+    .page {
+      max-width: 1200px;
+      margin: 40px auto;
+      padding: 0 20px;
+    }
+
+    h1 {
+      font-size: 48px;
+      font-weight: 800;
+      margin-bottom: 10px;
+    }
+
+    .subtitle {
+      color: #666;
+      font-size: 17px;
+      margin-bottom: 26px;
+    }
+
+    .controls {
+      display: flex;
+      gap: 12px;
+      flex-wrap: wrap;
+      margin-bottom: 28px;
+    }
+
+    .btn {
+      background: #fff;
+      border: 1px solid #e3e3e3;
+      padding: 10px 16px;
+      border-radius: 26px;
+      cursor: pointer;
+      font-size: 14px;
+      transition: .15s;
+    }
+
+    .btn:hover {
+      transform: translateY(-2px);
+    }
+
+    .section-title {
+      font-size: 22px;
+      font-weight: 700;
+      margin: 20px 0;
+    }
+
+    .cards {
+      display: grid;
+      gap: 22px;
+      grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+      margin-bottom: 80px;
+    }
+
+    .card {
+      background: #fff;
+      border-radius: 14px;
+      overflow: hidden;
+      cursor: pointer;
+      box-shadow: 0 6px 20px rgba(18, 18, 18, 0.06);
+      transition: .16s;
+    }
+
+    .card:hover {
+      transform: translateY(-6px);
+      box-shadow: 0 14px 30px rgba(0, 0, 0, 0.15);
+    }
+
+    .media {
+      height: 170px;
+      position: relative;
+    }
+
+    .media img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .badge {
+      position: absolute;
+      bottom: 12px;
+      left: 12px;
+      background: rgba(0, 0, 0, 0.7);
+      color: #fff;
+      padding: 7px 12px;
+      border-radius: 8px;
+      font-size: 13px;
+      font-weight: 600;
+    }
+
+    .info {
+      padding: 14px 16px 18px;
+    }
+
+    .info h3 {
+      font-size: 18px;
+      margin-bottom: 8px;
+    }
+
+    .meta {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 14px;
+      margin-bottom: 8px;
+      color: #3b3b3b;
+    }
+
+    .dot {
+      margin: 0 4px;
+      color: #999;
+    }
+
+    .cuisines {
+      font-size: 14px;
+      color: #666;
+      margin-bottom: 6px;
+    }
+
+    .location {
+      font-size: 13px;
+      color: #777;
+    }
+
+    @media(max-width:720px) {
+      h1 {
+        font-size: 36px;
+      }
+
+      .media {
+        height: 150px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="page">
+
+    <h1>Noodles</h1>
+    <p class="subtitle">Enjoy delicious, authentic & flavour–packed noodle dishes for a perfect meal.</p>
+
+    <div class="controls">
+      <button class="btn">Filter</button>
+      <button class="btn">Sort By ▼</button>
+      <button class="btn">10 Mins Delivery</button>
+    </div>
+
+    <div class="section-title">Restaurants to explore</div>
+
+    <div class="cards">
+
+      <article class="card">
+        <div class="media">
+          <img
+            src="https://media-assets.swiggy.com/swiggy/image/upload/fl_lossy,f_auto,q_auto,w_208,h_208,c_fit/FOOD_CATALOG/IMAGES/CMS/2024/6/7/38c2e066-8dd1-453d-b7c9-a40b4706dd55_8f6bfe25-466b-4c8a-88a5-73c27e254c42.jpg_compressed">
+          <div class="badge">ITEMS AT ₹79</div>
+        </div>
+        <div class="info">
+          <h3>Hotel Mangalam</h3>
+          <div class="meta">★ 4.4 <span class="dot">•</span> 15–20 mins</div>
+          <div class="cuisines">Chinese, Noodles, South Indian</div>
+          <div class="location">Krishnagiri Locality</div>
+        </div>
+      </article>
+
+
+      <article class="card">
+        <div class="media">
+          <img
+            src="https://media-assets.swiggy.com/swiggy/image/upload/fl_lossy,f_auto,q_auto,h_600/FOOD_CATALOG/IMAGES/CMS/2024/4/11/076ff76b-8389-4fda-b0e9-630554690594_5b61e475-ee5a-4466-bad7-b06427257396.jpg"
+            alt="Hakka Noodles">
+        </div>
+        <div class="info">
+          <h3>China Town Classic</h3>
+          <div class="meta">★ 4.3 <span class="dot">•</span> 20–25 mins</div>
+          <div class="cuisines">Chinese, Indo-Chinese, Noodles</div>
+          <div class="location">City Center</div>
+        </div>
+      </article>
+
+
+
+      <article class="card">
+        <div class="media">
+          <img
+            src="https://media-assets.swiggy.com/swiggy/image/upload/fl_lossy,f_auto,q_auto,w_208,h_208,c_fit/wdfy130tkoqosftyc2b9">
+          <div class="badge">ITEMS AT ₹99</div>
+        </div>
+        <div class="info">
+          <h3>Hotel Sri Saravana Bhavan</h3>
+          <div class="meta">★ 4.4 <span class="dot">•</span> 10–15 mins</div>
+          <div class="cuisines">South Indian, Chinese, Noodles</div>
+          <div class="location">Central Market</div>
+        </div>
+      </article>
+
+    </div>
+
+  </div>
+
+</body>
+
+</html>

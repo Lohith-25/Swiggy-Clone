@@ -1,0 +1,384 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Swiggy Offers</title>
+
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html,
+    body {
+      height: 100%;
+    }
+
+    body {
+      font-family: "Open Sans", system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+      background: #fafafa;
+      color: #222;
+      -webkit-font-smoothing: antialiased;
+    }
+
+
+
+    .navbar {
+      position: sticky;
+      top: 0;
+      z-index: 120;
+      background: #ffffff;
+      border-bottom: 1px solid #eee;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 16px 40px;
+    }
+
+    .nav-left {
+      display: flex;
+      align-items: center;
+      gap: 18px;
+    }
+
+    .logo {
+      height: 50px;
+      display: block;
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 18px;
+      align-items: center;
+    }
+
+    .nav-links a {
+      text-decoration: none;
+      color: #333;
+      font-weight: 600;
+      padding: 6px 8px;
+    }
+
+    .nav-links a.active,
+    .nav-links a:hover {
+      color: #ff5200;
+    }
+
+
+    .hero {
+      padding: 56px 24px 26px;
+      text-align: left;
+      max-width: 1100px;
+      margin: 0 auto;
+    }
+
+    .hero h1 {
+      font-size: 42px;
+      font-weight: 800;
+      margin-bottom: 8px;
+    }
+
+    .hero p {
+      color: #555;
+      font-size: 17px;
+      line-height: 1.6;
+      margin-bottom: 20px;
+    }
+
+
+    .chips {
+      display: flex;
+      gap: 12px;
+      align-items: center;
+      margin-top: 12px;
+    }
+
+    .chip {
+      background: #fff;
+      border: 1px solid #e6e6e6;
+      padding: 10px 14px;
+      border-radius: 24px;
+      font-weight: 600;
+      color: #444;
+      box-shadow: 0 3px 14px rgba(20, 20, 20, 0.04);
+    }
+
+
+    .offers-wrap {
+      max-width: 1200px;
+      margin: 34px auto 80px;
+      padding: 0 20px;
+    }
+
+    .offers-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 28px;
+    }
+
+    .offer-card {
+      background: #fff;
+      border-radius: 14px;
+      overflow: hidden;
+      box-shadow: 0 8px 30px rgba(15, 15, 15, 0.06);
+      transition: transform .18s, box-shadow .18s;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .offer-card:hover {
+      transform: translateY(-6px);
+      box-shadow: 0 18px 40px rgba(12, 12, 12, 0.09);
+    }
+
+    .offer-media {
+      position: relative;
+      height: 170px;
+      background: linear-gradient(180deg, rgba(0, 0, 0, 0) 60%, rgba(0, 0, 0, 0.45));
+      display: flex;
+      align-items: flex-end;
+      padding: 12px;
+    }
+
+    .offer-media img {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+
+    .badge {
+      position: absolute;
+      left: 12px;
+      top: 12px;
+      background: rgba(0, 0, 0, 0.7);
+      color: #fff;
+      padding: 6px 10px;
+      border-radius: 8px;
+      font-weight: 700;
+      font-size: 14px;
+    }
+
+    .offer-body {
+      padding: 14px 16px 18px;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    .offer-title {
+      font-weight: 800;
+      font-size: 18px;
+      color: #111;
+    }
+
+    .offer-meta {
+      color: #666;
+      font-size: 14px;
+    }
+
+    .offer-cuisines {
+      color: #666;
+      font-size: 13px;
+      margin-top: 6px;
+    }
+
+    .offer-footer {
+      margin-top: auto;
+      padding: 12px 16px;
+      border-top: 1px solid #f2f2f2;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .cta {
+      background: #ff5200;
+      color: #fff;
+      padding: 8px 12px;
+      border-radius: 6px;
+      font-weight: 700;
+      text-decoration: none;
+    }
+
+    .rating {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-weight: 700;
+      color: #0f9d58;
+    }
+
+    /* responsive */
+    @media (max-width:1100px) {
+      .offers-grid {
+        grid-template-columns: repeat(3, 1fr);
+      }
+    }
+
+    @media (max-width:820px) {
+      .offers-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .hero h1 {
+        font-size: 36px;
+      }
+    }
+
+    @media (max-width:520px) {
+      .offers-grid {
+        grid-template-columns: 1fr;
+        gap: 18px;
+      }
+
+      .nav-links {
+        display: none;
+      }
+
+      .hero {
+        padding: 28px 14px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+
+  <header class="navbar">
+    <div class="nav-left">
+      <a href="index.html"><img class="logo" src="https://logodownload.org/wp-content/uploads/2020/11/swiggy-logo.png"
+          alt="logo"></a>
+    </div>
+
+    <nav class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="corporate.html">Swiggy Coporation</a>
+      <a href="offers.html" class="active">Offers</a>
+      <a href="#">Help</a>
+      <a href="#">Sign In</a>
+    </nav>
+  </header>
+
+
+
+  <section class="hero">
+    <h1>Offers & Promotions</h1>
+    <p>Grab the latest deals from restaurants near you — discounts, combo offers, and limited-time promos. Click any
+      card to view restaurants participating in that offer.</p>
+
+    <div class="chips">
+      <div class="chip">All Offers</div>
+      <div class="chip">Discounts</div>
+      <div class="chip">Bank Offers</div>
+      <div class="chip">Upto 50% Off</div>
+    </div>
+  </section>
+
+
+  <div class="offers-wrap">
+    <div class="offers-grid">
+
+
+
+      <article class="offer-card">
+        <div class="offer-media">
+          <span class="badge">20% OFF</span>
+          <img class="sc-eeDRCY nODVy"
+            src="https://media-assets.swiggy.com/swiggy/image/upload/fl_lossy,f_auto,q_auto,w_660/RX_THUMBNAIL/IMAGES/VENDOR/2025/12/4/4054f8e2-41bb-4494-a599-55b93b4edb1f_313830.JPG"
+            alt="Aubree">
+        </div>
+        <div class="offer-body">
+          <div class="offer-title">20% off on select restaurants</div>
+          <div class="offer-meta">Valid on orders above ₹299 • Upto ₹80</div>
+          <div class="offer-cuisines">Indian, Chinese, Fast Food</div>
+        </div>
+        <div class="offer-footer">
+          <div class="rating">★ 4.3</div>
+          <a class="cta" href="#">View Restaurants</a>
+        </div>
+      </article>
+
+
+      <article class="offer-card">
+        <div class="offer-media">
+          <span class="badge">FLAT ₹99</span>
+          <img
+            src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?q=80&w=1400&auto=format&fit=crop&ixlib=rb-4.0.3&s=bd1f6a5f4bea5cb5b3b6a2ae0d5a6cde"
+            alt="offer image">
+        </div>
+        <div class="offer-body">
+          <div class="offer-title">Combo meals starting at ₹99</div>
+          <div class="offer-meta">Great for quick lunches • Limited time</div>
+          <div class="offer-cuisines">Burgers, Rolls, Sandwich</div>
+        </div>
+        <div class="offer-footer">
+          <div class="rating">★ 4.1</div>
+          <a class="cta" href="#">View Restaurants</a>
+        </div>
+      </article>
+
+
+
+      <article class="offer-card">
+        <div class="offer-media">
+          <span class="badge">40% OFF</span>
+          <img
+            src="https://images.unsplash.com/photo-1544025162-d76694265947?q=80&w=1400&auto=format&fit=crop&ixlib=rb-4.0.3&s=bb2f6a86d71c7d7c0b9f85a2a1c4f0a1"
+            alt="offer image">
+        </div>
+        <div class="offer-body">
+          <div class="offer-title">Bank Offer: Extra 15% off</div>
+          <div class="offer-meta">Use CARDXYZ at checkout • Max ₹120</div>
+          <div class="offer-cuisines">North Indian, Biryani</div>
+        </div>
+        <div class="offer-footer">
+          <div class="rating">★ 4.5</div>
+          <a class="cta" href="#">View Restaurants</a>
+        </div>
+      </article>
+
+
+      <article class="offer-card">
+        <div class="offer-media">
+          <span class="badge">FREE DEL</span>
+          <img
+            src="https://images.unsplash.com/photo-1627308595229-7830a5c91f9f?q=80&w=1400&auto=format&fit=crop&ixlib=rb-4.0.3&s=3a1f2d2c5b8f9c6a0d4b1b9f5a0f9b3d"
+            alt="offer image">
+        </div>
+        <div class="offer-body">
+          <div class="offer-title">Free delivery on selected restaurants</div>
+          <div class="offer-meta">No delivery fee • Min order ₹199</div>
+          <div class="offer-cuisines">Desserts, Beverages</div>
+        </div>
+        <div class="offer-footer">
+          <div class="rating">★ 4.2</div>
+          <a class="cta" href="#">View Restaurants</a>
+        </div>
+      </article>
+
+
+      <article class="offer-card">
+        <div class="offer-media">
+          <span class="badge">BUY 1 GET 1</span>
+          <img
+            src="https://images.unsplash.com/photo-1540189549336-e6e99c3679fe?q=80&w=1400&auto=format&fit=crop&ixlib=rb-4.0.3&s=ff88b9bb7da1f6d9d2e2b5ea6a9b0a8f"
+            alt="offer image">
+        </div>
+        <div class="offer-body">
+          <div class="offer-title">Buy 1 Get 1 on select desserts</div>
+          <div class="offer-meta">Dessert cafes only • Same-day orders</div>
+          <div class="offer-cuisines">Desserts, Bakery</div>
+        </div>
+        <div class="offer-footer">
+          <div class="rating">★ 4.4</div>
+          <a class="cta" href="#">View Restaurants</a>
+        </div>
+      </article>

@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Pizza Collection</title>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: "Poppins", system-ui;
+      background: #f7f7f8;
+      color: #141414;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .page {
+      max-width: 1200px;
+      margin: 40px auto;
+      padding: 0 20px;
+    }
+
+    h1 {
+      font-size: 48px;
+      font-weight: 800;
+      margin-bottom: 10px;
+    }
+
+    .subtitle {
+      color: #666;
+      font-size: 17px;
+      margin-bottom: 26px;
+    }
+
+    .controls {
+      display: flex;
+      gap: 12px;
+      flex-wrap: wrap;
+      margin-bottom: 28px;
+    }
+
+    .btn {
+      background: #fff;
+      border: 1px solid #e3e3e3;
+      padding: 10px 16px;
+      border-radius: 26px;
+      cursor: pointer;
+      font-size: 14px;
+      box-shadow: 0 1px 4px rgba(0, 0, 0, 0.05);
+      transition: .15s;
+    }
+
+    .btn:hover {
+      transform: translateY(-2px)
+    }
+
+    .section-title {
+      font-size: 22px;
+      font-weight: 700;
+      margin: 20px 0;
+    }
+
+    .cards {
+      display: grid;
+      gap: 22px;
+      grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+      margin-bottom: 80px;
+    }
+
+    .card {
+      background: #fff;
+      border-radius: 14px;
+      overflow: hidden;
+      cursor: pointer;
+      box-shadow: 0 6px 20px rgba(18, 18, 18, 0.06);
+      transition: .16s;
+    }
+
+    .card:hover {
+      transform: translateY(-6px);
+      box-shadow: 0 12px 28px rgba(0, 0, 0, 0.15);
+    }
+
+    .media {
+      height: 170px;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .media img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .badge {
+      position: absolute;
+      bottom: 12px;
+      left: 12px;
+      background: rgba(0, 0, 0, 0.72);
+      color: #fff;
+      padding: 7px 12px;
+      border-radius: 8px;
+      font-size: 13px;
+      font-weight: 600;
+    }
+
+    .info {
+      padding: 14px 16px 18px;
+    }
+
+    .info h3 {
+      font-size: 18px;
+      margin-bottom: 8px;
+    }
+
+    .meta {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      color: #3b3b3b;
+      font-size: 14px;
+      margin-bottom: 8px;
+    }
+
+    .dot {
+      margin: 0 4px;
+      color: #999
+    }
+
+    .cuisines {
+      font-size: 14px;
+      color: #666;
+      margin-bottom: 6px;
+    }
+
+    .location {
+      font-size: 13px;
+      color: #777;
+    }
+
+    @media(max-width:720px) {
+      h1 {
+        font-size: 36px;
+      }
+
+      .media {
+        height: 150px;
+      }
+    }
+  </style>
+
+</head>
+
+<body>
+
+  <div class="page">
+
+    <h1>Pizzas</h1>
+    <p class="subtitle">Delicious handcrafted pizzas fresh from the oven — cheesy, crispy & irresistible.</p>
+
+    <div class="controls">
+      <button class="btn">Filter</button>
+      <button class="btn">Sort By ▼</button>
+      <button class="btn">10 Mins Delivery</button>
+    </div>
+
+    <div class="section-title">Restaurants to explore</div>
+
+    <div class="cards">
+
+
+      <article class="card">
+        <div class="media">
+          <img src="https://images.unsplash.com/photo-1594007654729-407eedc4be0c?auto=format&fit=crop&w=1200&q=60"
+            alt="Margherita Pizza">
+          <div class="badge">ITEMS AT ₹129</div>
+        </div>
+        <div class="info">
+          <h3>Pizza Paradise</h3>
+          <div class="meta">★ 4.4 <span class="dot">•</span> 20–25 mins</div>
+          <div class="cuisines">Italian, Pizza, Fast Food</div>
+          <div class="location">Krishnagiri Locality</div>
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="media">
+          <img src="https://images.unsplash.com/photo-1548365328-53a1e7a45c99?auto=format&fit=crop&w=1200&q=60"
+            alt="Veg Loaded Pizza">
+          <div class="badge">30% OFF UPTO ₹90</div>
+        </div>
+        <div class="info">
+          <h3>Oven Story Pizza</h3>
+          <div class="meta">★ 4.3 <span class="dot">•</span> 18–22 mins</div>
+          <div class="cuisines">Pizza, Italian, Cheese Burst</div>
+          <div class="location">City Center</div>
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="media">
+          <img src="https://images.unsplash.com/photo-1601924582971-dfbd8b61a9f8?auto=format&fit=crop&w=1200&q=60"
+            alt="Chicken Pepperoni Pizza">
+          <div class="badge">40% OFF UPTO ₹120</div>
+        </div>
+        <div class="info">
+          <h3>Pepperoni Hub</h3>
+          <div class="meta">★ 4.5 <span class="dot">•</span> 22–28 mins</div>
+          <div class="cuisines">American, Pizza, Chicken</div>
+          <div class="location">Highway Road</div>
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="media">
+          <img src="https://images.unsplash.com/photo-1593560708920-61dd15d56c44?auto=format&fit=crop&w=1200&q=60"
+            alt="Cheese Burst Pizza">
+          <div class="badge">ITEMS AT ₹149</div>
+        </div>
+        <div class="info">
+          <h3>Domino’s Pizza</h3>
+          <div class="meta">★ 4.2 <span class="dot">•</span> 15–20 mins</div>
+          <div class="cuisines">Pizza, Fast Food</div>
+          <div class="location">Central Market</div>
+        </div>
+      </article>
+
+    </div>
+  </div>
+
+</body>
+
+</html>

@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Cakes Collection</title>
+
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0
+    }
+
+    body {
+      font-family: "Poppins", system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+      background: #f7f7f8;
+      color: #141414;
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+    }
+
+
+    .page {
+      max-width: 1200px;
+      margin: 40px auto;
+      padding: 0 20px;
+    }
+
+
+
+    h1 {
+      font-size: 48px;
+      font-weight: 800;
+      margin-bottom: 10px;
+    }
+
+    .subtitle {
+      color: #666;
+      font-size: 17px;
+      margin-bottom: 26px;
+    }
+
+
+
+    .controls {
+      display: flex;
+      gap: 12px;
+      flex-wrap: wrap;
+      margin-bottom: 28px;
+    }
+
+    .btn {
+      background: #fff;
+      border: 1px solid #e8e8e8;
+      padding: 10px 16px;
+      border-radius: 26px;
+      cursor: pointer;
+      font-size: 14px;
+      box-shadow: 0 1px 4px rgba(0, 0, 0, 0.04);
+      transition: transform .12s, box-shadow .12s;
+    }
+
+    .btn:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+    }
+
+    .section-title {
+      font-size: 22px;
+      font-weight: 700;
+      margin: 20px 0;
+    }
+
+
+
+    .cards {
+      display: grid;
+      gap: 22px;
+      grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+      margin-bottom: 80px;
+    }
+
+
+
+    .card {
+      background: #fff;
+      border-radius: 14px;
+      overflow: hidden;
+      cursor: pointer;
+      box-shadow: 0 6px 20px rgba(18, 18, 18, 0.06);
+      transition: transform .16s, box-shadow .16s;
+    }
+
+    .card:hover {
+      transform: translateY(-6px);
+      box-shadow: 0 14px 30px rgba(0, 0, 0, 0.14);
+    }
+
+    .media {
+      height: 170px;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .media img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+
+    .badge {
+      position: absolute;
+      bottom: 12px;
+      left: 12px;
+      background: rgba(0, 0, 0, 0.72);
+      color: #fff;
+      padding: 7px 12px;
+      border-radius: 8px;
+      font-size: 13px;
+      font-weight: 600;
+    }
+
+    .info {
+      padding: 14px 16px 18px;
+    }
+
+    .info h3 {
+      font-size: 18px;
+      margin-bottom: 8px;
+    }
+
+    .meta {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      color: #3b3b3b;
+      font-size: 14px;
+      margin-bottom: 8px;
+    }
+
+    .dot {
+      margin: 0 4px;
+      color: #999
+    }
+
+    .cuisines {
+      font-size: 14px;
+      color: #666;
+      margin-bottom: 6px;
+    }
+
+    .location {
+      font-size: 13px;
+      color: #777;
+    }
+
+    /* Responsive tweaks */
+    @media(max-width:720px) {
+      h1 {
+        font-size: 36px;
+      }
+
+      .media {
+        height: 150px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="page">
+    <h1>Cakes</h1>
+    <p class="subtitle">Sweet, soft, and indulgent — discover cakes for every occasion: birthday, celebration or a
+      simple treat.</p>
+
+    <div class="controls">
+      <button class="btn">Filter</button>
+      <button class="btn">Sort By ▼</button>
+      <button class="btn">10 Mins Delivery</button>
+    </div>
+
+    <div class="section-title">Bakeries & Cake Shops to explore</div>
+
+    <div class="cards">
+
+
+      <article class="card">
+        <div class="media">
+          <img src="https://images.unsplash.com/photo-1606756796959-4b3b8c3c5e8f?auto=format&fit=crop&w=1200&q=60"
+            alt="Chocolate Cake">
+          <div class="badge">ITEMS AT ₹199</div>
+        </div>
+        <div class="info">
+          <h3>Velvet Bakery</h3>
+          <div class="meta">★ 4.7 <span class="dot">•</span> 15–20 mins</div>
+          <div class="cuisines">Cakes, Desserts, Bakery</div>
+          <div class="location">Baker Street</div>
+        </div>
+      </article>
+
+
+      <article class="card">
+        <div class="media">
+          <img src="https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=1200&q=60"
+            alt="Strawberry Cake">
+          <div class="badge">20% OFF UPTO ₹50</div>
+        </div>
+        <div class="info">
+          <h3>Berry Delights</h3>
+          <div class="meta">★ 4.5 <span class="dot">•</span> 18–24 mins</div>
+          <div class="cuisines">Cakes, Pastries</div>
+          <div class="location">Market Lane</div>
+        </div>
+      </article>
+
+
+
+      <article class="card">
+        <div class="media">
+          <img src="https://images.unsplash.com/photo-1542444459-db7a5b6f0c77?auto=format&fit=crop&w=1200&q=60"
+            alt="Cheesecake">
+          <div class="badge">ITEMS AT ₹249</div>
+        </div>
+        <div class="info">
+          <h3>Cheese & Crumb</h3>
+          <div class="meta">★ 4.6 <span class="dot">•</span> 20–30 mins</div>
+          <div class="cuisines">Cheesecakes, Desserts</div>
+          <div class="location">Central Avenue</div>
+        </div>
+      </article>
+
+
+      <article class="card">
+        <div class="media">
+          <img src="https://images.unsplash.com/photo-1562440499-64f3b6a2b8a6?auto=format&fit=crop&w=1200&q=60"
+            alt="Layer Cake">
+          <div class="badge">30% OFF UPTO ₹100</div>
+        </div>
+        <div class="info">
+          <h3>Layered Love</h3>
+          <div class="meta">★ 4.3 <span class="dot">•</span> 12–18 mins</div>
+          <div class="cuisines">Custom Cakes, Bakery</div>
+          <div class="location">Food Plaza</div>
+        </div>
+      </article>
+
+    </div>
+  </div>
+
+</body>
+
+</html>

@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Dosa Collection</title>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: "Poppins", system-ui, Arial, sans-serif;
+      background: #f7f7f8;
+      color: #141414;
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+    }
+
+
+    .page {
+      max-width: 1200px;
+      margin: 40px auto;
+      padding: 0 20px;
+    }
+
+
+    h1 {
+      font-size: 48px;
+      font-weight: 800;
+      margin-bottom: 10px;
+      line-height: 1;
+    }
+
+    .subtitle {
+      color: #666;
+      font-size: 17px;
+      margin-bottom: 26px;
+    }
+
+
+    .controls {
+      display: flex;
+      gap: 12px;
+      flex-wrap: wrap;
+      margin-bottom: 28px;
+    }
+
+    .btn {
+      background: #fff;
+      border: 1px solid #e6e6e6;
+      padding: 10px 16px;
+      border-radius: 26px;
+      cursor: pointer;
+      font-size: 14px;
+      transition: transform .12s, box-shadow .12s;
+    }
+
+    .btn:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.06);
+    }
+
+
+    .section-title {
+      font-size: 22px;
+      font-weight: 700;
+      margin: 20px 0 18px;
+    }
+
+
+    .cards {
+      display: grid;
+      gap: 22px;
+      grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+      margin-bottom: 80px;
+    }
+
+
+    .card {
+      background: #fff;
+      border-radius: 14px;
+      overflow: hidden;
+      cursor: pointer;
+      box-shadow: 0 6px 20px rgba(18, 18, 18, 0.06);
+      transition: transform .16s, box-shadow .16s;
+    }
+
+    .card:hover {
+      transform: translateY(-8px);
+      box-shadow: 0 18px 36px rgba(0, 0, 0, 0.14);
+    }
+
+    .media {
+      height: 170px;
+      position: relative;
+      background: #eee;
+    }
+
+    .media img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+
+    .badge {
+      position: absolute;
+      bottom: 12px;
+      left: 12px;
+      background: rgba(0, 0, 0, 0.7);
+      color: #fff;
+      padding: 7px 12px;
+      border-radius: 8px;
+      font-size: 13px;
+      font-weight: 700;
+    }
+
+    .info {
+      padding: 14px 16px 18px;
+    }
+
+    .info h3 {
+      font-size: 18px;
+      margin-bottom: 8px;
+    }
+
+    .meta {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 14px;
+      margin-bottom: 8px;
+      color: #3b3b3b;
+    }
+
+    .dot {
+      margin: 0 4px;
+      color: #999;
+    }
+
+    .cuisines {
+      font-size: 14px;
+      color: #666;
+      margin-bottom: 6px;
+    }
+
+    .location {
+      font-size: 13px;
+      color: #777;
+    }
+
+    /* Responsive  */
+    @media(max-width:720px) {
+      h1 {
+        font-size: 36px;
+      }
+
+      .media {
+        height: 150px;
+      }
+
+      .page {
+        margin: 20px auto;
+        padding: 0 14px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="page">
+
+    <h1>Dosa</h1>
+    <p class="subtitle">Bring home a plate of crispy, fluffy dosas — classic south-Indian comfort food done right.</p>
+
+    <div class="controls">
+      <button class="btn">Filter</button>
+      <button class="btn">Sort By ▼</button>
+      <button class="btn">10 Mins Delivery</button>
+    </div>
+
+    <div class="section-title">Restaurants to explore</div>
+
+    <div class="cards">
+
+
+      <article class="card">
+        <div class="media">
+          <img
+            src="https://images.unsplash.com/photo-1604908177522-3c57d0f2e3d8?q=80&w=1200&auto=format&fit=crop&ixlib=rb-4.0.3&s=9e5d82f6e6d5c1f8f5b4c2c8b7f7b0f2"
+            alt="Masala Dosa">
+          <div class="badge">ITEMS AT ₹59</div>
+        </div>
+        <div class="info">
+          <h3>Hotel Reddy's Dosa</h3>
+          <div class="meta">★ 4.5 <span class="dot">•</span> 10–15 mins</div>
+          <div class="cuisines">South Indian, Dosa, Breakfast</div>
+          <div class="location">Krishnagiri Locality</div>
+        </div>
+      </article>
+
+
+      <article class="card">
+        <div class="media">
+          <img
+            src="https://images.unsplash.com/photo-1604908554022-f7b4b2a6f0e3?q=80&w=1200&auto=format&fit=crop&ixlib=rb-4.0.3&s=4d3b6f8a8c1c5a1b2d6f0b0a4f3a8c9a"
+            alt="Paper Dosa">
+          <div class="badge">20% OFF UPTO ₹70</div>
+        </div>
+        <div class="info">
+          <h3>Annapoorna Classic</h3>
+          <div class="meta">★ 4.4 <span class="dot">•</span> 15–20 mins</div>
+          <div class="cuisines">South Indian, Dosa, Tiffin</div>
+          <div class="location">City Center</div>
+        </div>
+      </article>
+
+
+      <article class="card">
+        <div class="media">
+          <img
+            src="https://images.unsplash.com/photo-1604908177458-2d9f0e2bdc9b?q=80&w=1200&auto=format&fit=crop&ixlib=rb-4.0.3&s=c1f5d4b8c9a7e6f0b2c4d8a9e6f7a0d3"
+            alt="Rava Dosa">
+          <div class="badge">50% OFF UPTO ₹100</div>
+        </div>
+        <div class="info">
+          <h3>Hotel Mangalam</h3>
+          <div class="meta">★ 4.3 <span class="dot">•</span> 20–25 mins</div>
+          <div class="cuisines">South Indian, Rava Dosa, Sambar</div>
+          <div class="location">North Road</div>
+        </div>
+      </article>
+
+
+      <article class="card">
+        <div class="media">
+          <img
+            src="https://images.unsplash.com/photo-1604908177501-5a1f7e3f7b65?q=80&w=1200&auto=format&fit=crop&ixlib=rb-4.0.3&s=8f2b3c0d1a9b6e4f2c3a5b6c7d8e9a0b"
+            alt="Masala Dosa Plate">
+          <div class="badge">ITEMS AT ₹89</div>
+        </div>
+        <div class="info">
+          <h3>Hotel Sri Saravana Bhavan</h3>
+          <div class="meta">★ 4.6 <span class="dot">•</span> 12–18 mins</div>
+          <div class="cuisines">South Indian, Vegetarian, Dosa</div>
+          <div class="location">Central Market</div>
+        </div>
+      </article>
+
+    </div>
+
+  </div>
+
+</body>
+
+</html>

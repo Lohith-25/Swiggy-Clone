@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Swiggy Help & Support</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: "Segoe UI", sans-serif;
+        }
+
+        body {
+            background: #f8f8f8;
+            color: #333;
+        }
+
+        .navbar {
+            background: white;
+            padding: 16px 40px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-bottom: 1px solid #ddd;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+
+        .logo {
+            height: 50px;
+        }
+
+        .nav-links a {
+            text-decoration: none;
+            color: #333;
+            font-weight: 600;
+            margin-left: 20px;
+        }
+
+        .nav-links a:hover,
+        .nav-links .active {
+            color: #ff5200;
+        }
+
+
+        .help-container {
+            max-width: 1100px;
+            margin: 40px auto;
+            padding: 20px;
+        }
+
+        .help-heading {
+            font-size: 38px;
+            font-weight: 800;
+            margin-bottom: 10px;
+        }
+
+        .help-sub {
+            font-size: 17px;
+            color: #555;
+            margin-bottom: 40px;
+        }
+
+
+        .categories {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 25px;
+        }
+
+        .card {
+            background: white;
+            padding: 22px;
+            border-radius: 12px;
+            box-shadow: 0px 4px 18px rgba(0, 0, 0, 0.08);
+            transition: .25s;
+            cursor: pointer;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0px 8px 22px rgba(0, 0, 0, 0.12);
+        }
+
+        .card h3 {
+            font-size: 20px;
+            font-weight: 700;
+            margin-bottom: 10px;
+        }
+
+        .card p {
+            color: #666;
+            font-size: 14px;
+            line-height: 1.4;
+        }
+
+
+        .contact-box {
+            margin-top: 50px;
+            padding: 28px;
+            background: white;
+            border-radius: 12px;
+            box-shadow: 0px 4px 18px rgba(0, 0, 0, 0.08);
+        }
+
+        .contact-box h2 {
+            font-size: 28px;
+            margin-bottom: 10px;
+        }
+
+        .contact-box p {
+            font-size: 16px;
+            color: #555;
+            margin-bottom: 18px;
+        }
+
+        .contact-btn {
+            background: #ff5200;
+            color: white;
+            padding: 12px 22px;
+            border-radius: 8px;
+            text-decoration: none;
+            font-weight: 700;
+            display: inline-block;
+        }
+
+        .contact-btn:hover {
+            background: #e64600;
+        }
+
+        @media(max-width:768px) {
+            .categories {
+                grid-template-columns: 1fr;
+            }
+
+            .navbar {
+                padding: 16px 20px;
+            }
+        }
+    </style>
+
+</head>
+
+<body>
+
+
+    <header class="navbar">
+        <img src="https://logodownload.org/wp-content/uploads/2020/11/swiggy-logo.png" class="logo">
+
+        <nav class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="corporate.html">Swiggy Corporation</a>
+            <a href="offers.html">Offers</a>
+            <a href="help.html" class="active">Help</a>
+            <a href="#">Sign-in</a>
+        </nav>
+    </header>
+
+
+    <div class="help-container">
+
+        <h1 class="help-heading">Help & Support</h1>
+        <p class="help-sub">Let's get your issues resolved quickly. Choose a category below.</p>
+
+
+        <div class="categories">
+
+            <div class="card">
+                <h3>Order Issues</h3>
+                <p>Missing items, wrong order, late delivery, or food quality concerns.</p>
+            </div>
+
+            <div class="card">
+                <h3>Payments & Refunds</h3>
+                <p>Refund status, payment failure, or double-charged transactions.</p>
+            </div>
+
+            <div class="card">
+                <h3>Account & App</h3>
+                <p>Login issues, updating phone numbers, notifications, or app errors.</p>
+            </div>
+
+            <div class="card">
+                <h3>Partner With Us</h3>
+                <p>Restaurant onboarding, menu updates, payout help.</p>
+            </div>
+
+            <div class="card">
+                <h3>Delivery Partner Support</h3>
+                <p>Earnings, incentives, ratings, or account problems.</p>
+            </div>
+
+            <div class="card">
+                <h3>Swiggy One</h3>
+                <p>Membership, benefits, renewal, cancellations.</p>
+            </div>
+
+        </div>
+
+
+        <div class="contact-box">
+            <h2>Still Need Help?</h2>
+            <p>Our support team is available 24/7 to assist you with any issue.</p>
+
+            <a href="#" class="contact-btn">Chat with Support</a>
+        </div>
+
+    </div>
+
+</body>
+
+</html>
